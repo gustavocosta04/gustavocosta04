@@ -31,6 +31,7 @@ Churn
 Retenção
 Consumo Musical
 Perfil dos Usuários
+
 🛠 Tecnologias
 Power BI
 SQL
@@ -40,6 +41,7 @@ Pandas
 Excel
 Git
 GitHub
+
 📫 Contato
 
 LinkedIn:
