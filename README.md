@@ -13,6 +13,7 @@ Python
 Pandas
 Excel
 Git e GitHub
+
 🚀 Projetos em Destaque
 
 🎧 Spotify Business Intelligence
