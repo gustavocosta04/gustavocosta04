@@ -1,16 +1,50 @@
-## Hi there 👋
+👋 Olá, eu sou Gustavo Costa
 
-<!--
-**gustavocosta04/gustavocosta04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Formado em Ciência da Computação
 
-Here are some ideas to get you started:
+📊 Focado em Data Analytics, Business Intelligence e Visualização de Dados
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Experiência com:
+
+Power BI
+SQL
+PostgreSQL
+Python
+Pandas
+Excel
+Git e GitHub
+🚀 Projetos em Destaque
+
+🎧 Spotify Business Intelligence
+
+Python
+PostgreSQL
+Power BI
+DAX
+Git
+
+📈 Dashboard completo com indicadores de:
+
+Receita (MRR)
+Churn
+Retenção
+Consumo Musical
+Perfil dos Usuários
+🛠 Tecnologias
+Power BI
+SQL
+Python
+PostgreSQL
+Pandas
+Excel
+Git
+GitHub
+📫 Contato
+
+LinkedIn:
+
+linkedin.com/in/gustavo-costa-jacinto-65903524b
+
+GitHub:
+
+github.com/gustavocosta04
