@@ -48,3 +48,6 @@ linkedin.com/in/gustavo-costa-jacinto-65903524b
 GitHub:
 
 github.com/gustavocosta04
+
+Email:
+gustavocostajacinto0@gmail.com
